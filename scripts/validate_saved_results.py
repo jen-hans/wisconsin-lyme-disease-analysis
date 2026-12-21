@@ -1,3 +1,8 @@
+# AI-generated supplemental validation script.
+# Developed using ChatGPT to independently verify
+# the numerical results of Jennifer Hans's research.
+# Not part of the author's original analysis code.
+
 """Validate the supplied saved forest-model outputs without fetching data."""
 from pathlib import Path
 
