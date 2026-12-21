@@ -1,3 +1,7 @@
+# AI-generated supplemental validation script.
+# Developed using ChatGPT to independently verify
+# the numerical results of Jennifer Hans's research.
+# Not part of the author's original analysis code.
 """Independently recalculate the saved analysis using the supplied data.
 
 Uses NumPy/Pandas, not the primary statsmodels script. Clustered covariance
