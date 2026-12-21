@@ -89,8 +89,8 @@ These are exploratory model departures, not evidence of anomalous individual ris
 | [scripts/](scripts/) | Data acquisition and analysis scripts with repository-relative paths; unmodified originals in `scripts/original/` |
 | [data/](data/) | Original cleaned Lyme, precipitation and forest datasets; preserved originals in `data/source/` |
 | [documentation/](documentation/) | Provenance, data dictionary, validation notes and change log |
-| [figures/](figures/) | Current author-exported figures as PDF and PNG; earlier files archived under original/ |
-| [results/](results/) | Supplied tabular results, current table PDF and PNG exports, and archived earlier files |
+| [figures/](figures/) | Current author-exported figures in PDF and PNG formats |
+| [results/](results/) | Statistical analysis results in CSV format and research tables in PDF and PNG formats |
 | [report/](report/) | Final four-page executive summary documenting research findings and methodology |
 
 ## Reproduce the analysis
