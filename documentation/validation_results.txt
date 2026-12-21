@@ -13,3 +13,26 @@ Flagged counties verified: 5
 Saved two-way model R² gain: 0.365767 percentage points
 Saved forest-model checks passed; live acquisition not tested.
 Independent validation of all saved numerical analysis outputs passed.
+
+AUTHOR REPRODUCIBILITY VERIFICATION
+Date: December 21, 2026
+Environment: Spyder, macOS
+Input: Freshly downloaded GitHub repository
+
+Project_explore.py: Successfully executed
+validate_analysis.py: Successfully executed
+
+Comparison with original analysis:
+- Pearson precipitation correlation: -0.068
+- Log-transformed precipitation correlation: -0.080
+- Spearman precipitation correlation: -0.093
+- Untransformed forest model R-squared: 0.4317
+- Log-transformed forest model R-squared: 0.5200
+- Forest model observations: 72
+- All five flagged counties and their displayed
+  studentized residuals matched the original analysis.
+
+Supplemental validation scripts were generated using
+ChatGPT for independent numerical verification.
+
+Live data retrieval was not revalidated.
