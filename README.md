@@ -91,7 +91,7 @@ These are exploratory model departures, not evidence of anomalous individual ris
 | [documentation/](documentation/) | Provenance, data dictionary, validation notes and change log |
 | [figures/](figures/) | Current author-exported figures as PDF and PNG; earlier files archived under original/ |
 | [results/](results/) | Supplied tabular results, current table PDF and PNG exports, and archived earlier files |
-| [report/](report/) | Revised four-page executive summary; previous version in `report/archive/` |
+| [report/](report/) | Final four-page executive summary documenting research findings and methodology |
 
 ## Reproduce the analysis
 
