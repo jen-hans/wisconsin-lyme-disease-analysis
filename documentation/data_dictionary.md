@@ -88,7 +88,7 @@ Coefficient and p-value are missing by design for the model without precipitatio
 | residual | Observed minus fitted log mean incidence |
 | studentized_residual | Externally studentized residual; absolute value > 2 flags unusual counties |
 
-The current county-level CSV omits the unnecessary index, matching the updated analysis script. The earlier indexed file is archived in results/original/. The unusual-counties CSV omits the index. No values have been changed.
+The current county-level CSV omits the unnecessary index, matching the updated analysis script. The unusual-counties CSV omits the index. No values have been changed.
 
 ## Annual precipitation summary — results/annual_precip_statistics.csv (observed)
 
