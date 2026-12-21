@@ -1,0 +1,15 @@
+Full county-year input coverage verified
+Annual counts and summary statistics match
+720-row merged panel, lag and transformation match
+Pearson crude/log: -0.06766401990668804 -0.08010576908694607
+Precipitation Only: R²=0.00641693, p=0.03229677
+County Fixed Effects: R²=0.68953950, p=0.16814556
+Year Fixed Effects: R²=0.04678145, p=0.66025870
+County and Year Fixed Effects: R²=0.73837001, p=0.00535990
+County and Year Without Precipitation: R²=0.73471235
+County mean incidence matches the saved forest analysis
+Forest model: n=72, r=0.721082, R²=0.519959
+Flagged counties verified: 5
+Saved two-way model R² gain: 0.365767 percentage points
+Saved forest-model checks passed; live acquisition not tested.
+Independent validation of all saved numerical analysis outputs passed.

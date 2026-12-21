@@ -1,0 +1,7 @@
+# Direct external dependencies (original versions were not supplied)
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+requests
